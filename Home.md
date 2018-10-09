@@ -20,6 +20,7 @@
   - Amazon Fire 7
     - [[Fire 7 cleanup tool|https://forum.xda-developers.com/amazon-fire/general/tool-amazon-fire-7-7gen-fire-os-5-6-x-t3815112]]
 - software
+  - [[app to run web dashboard|https://github.com/thanksmister/wallpanel-android]]
   - [[https://community.openhab.org/t/dashboard-ui-suitable-for-tablets/2329]]
   - [[smashing|https://github.com/Smashing/smashing]] successor of [[dashing|https://github.com/Shopify/dashing]]
   - [[Sample implementation on dashing.io|https://blog.smartthings.com/stories/home-automation-dashboard/]]
