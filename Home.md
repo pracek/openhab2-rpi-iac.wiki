@@ -1,21 +1,27 @@
-# OpenHab2 infrastucture as code for Raspberry Pi
+# Home automation with Openhab2, wall mounted controll units, multiroom audio and smart appliances
 
-## Tech
-- Raspbian
-- run OpenHab2 dockerised
-- use Ansible for provisioning
-- [[https://mosquitto.org/]] for MQTT and [[https://github.com/jpmens/mqttwarn]] for MQTT monitoring
-- [[https://grafana.com/]] or [[Splunk Free|http://docs.splunk.com/Documentation/Splunk/7.1.3/Admin/MoreaboutSplunkFree]]
-- Sonoff switches with [[Tasmota firmware|https://github.com/arendst/Sonoff-Tasmota/wiki]]
+#### Home automation system - OpenHAB2 on Raspberry Pi
+- [[OpenHabIan|https://www.openhab.org/docs/installation/openhabian.html]]
+  - Raspberry Pi + ...
+  - OpenHab2 + ...
+  - [[Mosquitto for MQTT|https://mosquitto.org/]] + ...
+  - [[Grafana|https://grafana.com/]] + ...
+  - [[NodeRED|https://nodered.org/]]
 - [[Supla?|https://www.supla.org/]] with [[OpenHab binding|https://github.com/magx2/openhab2-addons/blob/supla/addons/binding/org.openhab.binding.supla/README.md]]
 
+#### Smart devices
+- Smart switches (power, light) - Sonoff with [[Tasmota firmware|https://github.com/arendst/Sonoff-Tasmota/wiki]]
+- Power meter: TODO
+- ...
 
-#### Materials
-- good starting point [[https://github.com/schnidrig/openhab-ansible]]
-- [[http://www.hietala.org/automating-raspberry-pi-setup-with-ansible.html]]
-- [[https://www.openhab.org/docs/installation/docker.html#installation-through-docker]]
-- tablet dashboard on Amazon Fire 7
+
+#### Wall mounted dashboards
+- hardware
+  - Amazon Fire 7
+    - [[Fire 7 cleanup tool|https://forum.xda-developers.com/amazon-fire/general/tool-amazon-fire-7-7gen-fire-os-5-6-x-t3815112]]
+- software
   - [[https://community.openhab.org/t/dashboard-ui-suitable-for-tablets/2329]]
-  - [[https://github.com/Shopify/dashing]]
-  - [[https://github.com/Smashing/smashing]]
-  - Implementation on dashing.io [[https://blog.smartthings.com/stories/home-automation-dashboard/]]
+  - [[smashing|https://github.com/Smashing/smashing]] successor of [[dashing|https://github.com/Shopify/dashing]]
+  - [[Sample implementation on dashing.io|https://blog.smartthings.com/stories/home-automation-dashboard/]]
+
+#### Mobile app for iOS
