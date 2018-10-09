@@ -17,4 +17,5 @@
 - tablet dashboard on Amazon Fire 7
   - [[https://community.openhab.org/t/dashboard-ui-suitable-for-tablets/2329]]
   - [[https://github.com/Shopify/dashing]]
+  - [[https://github.com/Smashing/smashing]]
   - Implementation on dashing.io [[https://blog.smartthings.com/stories/home-automation-dashboard/]]
