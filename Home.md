@@ -11,6 +11,7 @@
 
 #### Smart devices
 - Smart switches (power, light) - Sonoff with [[Tasmota firmware|https://github.com/arendst/Sonoff-Tasmota/wiki]]
+- Tiny switch for in-power box usage - [[Shelly|http://www.thesmarthomehookup.com/the-shelly-1-smart-relay-is-it-better-than-the-sonoff-basic/]]
 - Power meter: TODO
 - ...
 
